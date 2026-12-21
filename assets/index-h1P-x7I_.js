@@ -1,0 +1,1 @@
+import{l as e,c as r,j as a}from"./ads-BX_Y4yei.js";/* empty css              */const t=await e("banners");t&&r.createRoot(document.getElementById("root")).render(a.jsx("a",{className:"banner",href:t.link,children:a.jsx("img",{src:t.src,alt:`광고: ${t.alt}`})}));
