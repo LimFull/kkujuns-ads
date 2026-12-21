@@ -1,0 +1,19 @@
+{
+  "link": "https://tossminiapp.com/s/RtuydDUq",
+  "banners": [
+    { "src": "banners/coffee.jpg", "alt": "오늘 커피 누가 사? 내기한판 열기" },
+    { "src": "banners/meal.jpg", "alt": "밥값 낼 사람 게임이 골라요. 내기한판 열기" },
+    { "src": "banners/dishes.jpg", "alt": "설거지 누가 할래? 내기한판 열기" },
+    { "src": "banners/zombie.jpg", "alt": "물리면 좀비, 남으면 1등. 내기한판 열기" },
+    { "src": "banners/names.jpg", "alt": "이름만 넣으면 바로 한 판. 내기한판 열기" },
+    { "src": "banners/newyear.jpg", "alt": "새해 첫 커피 누가 살까? 내기한판 열기", "until": "2027-01-31" }
+  ],
+  "videos": [
+    { "src": "videos/horse-coffee.mp4" },
+    { "src": "videos/zombie.mp4" },
+    { "src": "videos/top-karaoke.mp4", "until": "2026-12-31" },
+    { "src": "videos/bomb-toast.mp4", "until": "2026-12-31" },
+    { "src": "videos/marble-gift.mp4", "until": "2026-12-31" },
+    { "src": "videos/ice-strawberry.mp4", "until": "2026-12-31" }
+  ]
+}
